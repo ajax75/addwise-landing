@@ -1,0 +1,19 @@
+# dependencies and build output
+node_modules
+dist
+.ssr
+
+# local working files (screenshots, design-tool cache, backups)
+shots
+.taste-skill
+_backup-*
+_feed-append
+
+# env and editor/OS noise
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode
+.idea
